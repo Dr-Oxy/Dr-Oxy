@@ -20,7 +20,7 @@ Hey there! I'm **Dr-Oxy**, a passionate frontend developer who loves building pl
 
 ## ✨ My Motto
 
-> **"Coding smiles into screens, one pixel at a time!"** 😄✨
+> **"Creating perfection, one pixel at a time!"** 😄✨
 
 ---
 
